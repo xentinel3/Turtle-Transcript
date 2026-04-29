@@ -82,6 +82,23 @@ Installed packages:
 - `scipy`: resampling captured audio.
 - `soundfile`: writing WAV test captures.
 
+## Code Structure
+
+The CLI is intentionally thin so a future GUI can reuse the same services.
+
+```text
+main.py                         CLI entry point
+turtle_transcription/
+  audio.py                      device discovery, capture, audio normalization
+  cli.py                        argparse commands and terminal presentation
+  config.py                     project paths and audio constants
+  gpu.py                        Windows NVIDIA DLL setup
+  paths.py                      generated capture/transcript file paths
+  services.py                   feature orchestration
+  transcription.py              faster-whisper model loading and inference
+  transcripts.py                transcript data models and TXT formatting
+```
+
 ## GPU Plan
 
 The transcription model should run on CUDA:
