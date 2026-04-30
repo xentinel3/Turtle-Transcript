@@ -2,6 +2,7 @@ from pathlib import Path
 
 
 PROJECT_DIR = Path(__file__).resolve().parent.parent
+ASSET_DIR = PROJECT_DIR / "assets"
 CAPTURE_DIR = PROJECT_DIR / "captures"
 TRANSCRIPT_DIR = PROJECT_DIR / "transcripts"
 

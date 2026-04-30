@@ -1,1 +1,1 @@
-"""Turtle Transcription package."""
+"""Turtle Transcript package."""

@@ -1,0 +1,55 @@
+<svg width="680" height="680" viewBox="0 0 680 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Turtle Transcript icon</title>
+<desc>Minimalist kawaii turtle with coral accent color</desc>
+<rect width="680" height="680" rx="140" fill="#D6F0E8"/>
+<circle cx="340" cy="300" r="200" fill="none" stroke="#A8DCC8" stroke-width="1.2" opacity="0.6"/>
+<circle cx="340" cy="300" r="240" fill="none" stroke="#A8DCC8" stroke-width="0.9" opacity="0.4"/>
+<circle cx="340" cy="300" r="275" fill="none" stroke="#A8DCC8" stroke-width="0.7" opacity="0.3"/>
+<path d="M60 390 Q88 378 116 390 Q144 402 172 390" stroke="#e5877e" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.5"/>
+<path d="M490 460 Q518 448 546 460 Q574 472 602 460" stroke="#e5877e" stroke-width="1.5" fill="none" stroke-linecap="round" opacity="0.4"/>
+<path d="M555 128 Q578 118 601 128 Q624 138 644 128" stroke="#e5877e" stroke-width="1.2" fill="none" stroke-linecap="round" opacity="0.3"/>
+<g opacity="0.9">
+  <line x1="96" y1="530" x2="96" y2="496" stroke="#e5877e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="96" y1="514" x2="80"  y2="500" stroke="#e5877e" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="96" y1="514" x2="112" y2="500" stroke="#e5877e" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="96" y1="506" x2="84"  y2="494" stroke="#e5877e" stroke-width="2" stroke-linecap="round"/>
+  <line x1="96" y1="506" x2="108" y2="494" stroke="#e5877e" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="96"  cy="496" r="4.5" fill="#f2aba4"/>
+  <circle cx="80"  cy="500" r="3.5" fill="#f2aba4"/>
+  <circle cx="112" cy="500" r="3.5" fill="#f2aba4"/>
+  <circle cx="84"  cy="494" r="3" fill="#f2aba4"/>
+  <circle cx="108" cy="494" r="3" fill="#f2aba4"/>
+  <line x1="118" y1="537" x2="118" y2="507" stroke="#e5877e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="118" y1="523" x2="105" y2="511" stroke="#e5877e" stroke-width="2.5" stroke-linecap="round"/>
+  <line x1="118" y1="523" x2="131" y2="511" stroke="#e5877e" stroke-width="2.5" stroke-linecap="round"/>
+  <circle cx="118" cy="507" r="4.5" fill="#f2aba4"/>
+  <circle cx="105" cy="511" r="3.5" fill="#f2aba4"/>
+  <circle cx="131" cy="511" r="3.5" fill="#f2aba4"/>
+  <ellipse cx="107" cy="543" rx="18" ry="6" fill="#e5877e" opacity="0.3"/>
+</g>
+<circle cx="575" cy="96"  r="4" fill="#e5877e" opacity="0.55"/>
+<circle cx="591" cy="110" r="3" fill="#e5877e" opacity="0.4"/>
+<circle cx="565" cy="120" r="2.5" fill="#e5877e" opacity="0.3"/>
+<circle cx="76"  cy="168" r="3.5" fill="#e5877e" opacity="0.4"/>
+<circle cx="90"  cy="183" r="2.5" fill="#e5877e" opacity="0.3"/>
+<circle cx="608" cy="400" r="3" fill="#e5877e" opacity="0.35"/>
+<ellipse cx="340" cy="136" rx="46" ry="54" fill="#5BBF7A"/>
+<ellipse cx="196" cy="252" rx="68" ry="23" fill="#5BBF7A" transform="rotate(-25,196,252)"/>
+<ellipse cx="484" cy="252" rx="68" ry="23" fill="#5BBF7A" transform="rotate(25,484,252)"/>
+<ellipse cx="234" cy="462" rx="57" ry="20" fill="#5BBF7A" transform="rotate(135,234,462)"/>
+<ellipse cx="446" cy="462" rx="57" ry="20" fill="#5BBF7A" transform="rotate(45,446,462)"/>
+<ellipse cx="340" cy="500" rx="14" ry="23" fill="#5BBF7A"/>
+<circle cx="340" cy="330" r="142" fill="#3A8F55"/>
+<circle cx="340" cy="330" r="128" fill="#4AAD68"/>
+<circle cx="340" cy="270" r="35" fill="#3A8F55" opacity="0.5"/>
+<circle cx="274" cy="305" r="32" fill="#3A8F55" opacity="0.5"/>
+<circle cx="406" cy="305" r="32" fill="#3A8F55" opacity="0.5"/>
+<circle cx="300" cy="372" r="30" fill="#3A8F55" opacity="0.5"/>
+<circle cx="380" cy="372" r="30" fill="#3A8F55" opacity="0.5"/>
+<circle cx="340" cy="394" r="30" fill="#3A8F55" opacity="0.5"/>
+<circle cx="328" cy="92" r="5" fill="#1C2B1E" opacity="0.5"/>
+<circle cx="352" cy="92" r="5" fill="#1C2B1E" opacity="0.5"/>
+<text x="340" y="570" text-anchor="middle" font-family="Georgia, serif" font-size="34" font-weight="700" letter-spacing="1" fill="#2A6B45">Turtle</text>
+<text x="340" y="610" text-anchor="middle" font-family="Georgia, serif" font-size="24" font-weight="400" letter-spacing="6" fill="#3A8F55">TRANSCRIPT</text>
+<line x1="210" y1="626" x2="470" y2="626" stroke="#e5877e" stroke-width="1.5" opacity="0.7"/>
+</svg>

@@ -1,4 +1,4 @@
-# Turtle Transcription
+# Turtle Transcript
 
 Local, terminal-first real-time transcription prototype for Windows.
 
@@ -6,7 +6,7 @@ The first goal is not a polished app. The first goal is to prove that this compu
 
 ## Target Use Case
 
-During a call, Turtle Transcription listens to the audio coming from the computer speakers or headset and prints a live transcript. The app should not depend on Zoom, Teams, Meet, WhatsApp, or any specific calling app.
+During a call, Turtle Transcript listens to the audio coming from the computer speakers or headset and prints a live transcript. The app should not depend on Zoom, Teams, Meet, WhatsApp, or any specific calling app.
 
 ## Prototype Architecture
 
@@ -93,10 +93,12 @@ turtle_transcription/
   cli.py                        argparse commands and terminal presentation
   config.py                     project paths and audio constants
   gpu.py                        Windows NVIDIA DLL setup
+  live_engine.py                reusable live transcription engine for UI/frontends
   paths.py                      generated capture/transcript file paths
   services.py                   feature orchestration
   transcription.py              faster-whisper model loading and inference
   transcripts.py                transcript data models and TXT formatting
+  ui.py                         PySide6 desktop setup window and floating bar
 ```
 
 ## GPU Plan
@@ -150,6 +152,22 @@ List audio devices:
 ```powershell
 uv run python main.py devices
 ```
+
+Open the desktop UI:
+
+```powershell
+uv run python main.py gui
+```
+
+The app icon is loaded from `assets/turtle_transcript.png`. A Windows desktop shortcut can use `assets/turtle_transcript.ico`.
+
+The UI currently provides:
+
+- Source mode: system audio, microphone, or mixed.
+- System audio device selection.
+- Microphone device selection when Windows exposes one.
+- Language, chunk size, caption size, bold text, and final-pass options.
+- A floating always-on-top transcript bar with a Stop button.
 
 Current discovery result on this machine:
 

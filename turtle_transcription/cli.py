@@ -7,14 +7,7 @@ from pathlib import Path
 from rich.console import Console
 from rich.table import Table
 
-from turtle_transcription.audio import device_name, list_audio_devices
 from turtle_transcription.config import TRANSCRIPT_DIR
-from turtle_transcription.services import (
-    live_transcription,
-    polish_transcript,
-    record_test,
-    transcribe_file,
-)
 from turtle_transcription.transcription import TranscriptionConfig
 
 
@@ -22,6 +15,8 @@ console = Console()
 
 
 def list_devices() -> None:
+    from turtle_transcription.audio import device_name, list_audio_devices
+
     default_speaker, default_microphone, speakers, microphones = list_audio_devices()
 
     console.print("[bold]Default devices[/bold]")
@@ -75,6 +70,7 @@ def build_parser() -> argparse.ArgumentParser:
     )
     subparsers = parser.add_subparsers(dest="command")
     subparsers.add_parser("devices", help="List audio input and output devices.")
+    subparsers.add_parser("gui", help="Open the Turtle Transcript desktop UI.")
 
     record_parser = subparsers.add_parser(
         "record-test",
@@ -135,11 +131,20 @@ def main() -> None:
         list_devices()
         return
 
+    if args.command == "gui":
+        from turtle_transcription.ui import run_ui
+
+        raise SystemExit(run_ui())
+
     if args.command == "record-test":
+        from turtle_transcription.services import record_test
+
         record_test(seconds=args.seconds, source=args.source, console=console)
         return
 
     if args.command == "transcribe-file":
+        from turtle_transcription.services import transcribe_file
+
         transcribe_file(
             audio_path=args.audio_path,
             config=TranscriptionConfig(
@@ -154,6 +159,8 @@ def main() -> None:
         return
 
     if args.command == "polish-transcript":
+        from turtle_transcription.services import polish_transcript
+
         output_path = args.output
         if output_path is None:
             timestamp = datetime.now().strftime("%Y%m%d-%H%M%S")
@@ -174,6 +181,8 @@ def main() -> None:
         return
 
     if args.command == "live":
+        from turtle_transcription.services import live_transcription
+
         live_transcription(
             source=args.source,
             chunk_seconds=args.chunk_seconds,
